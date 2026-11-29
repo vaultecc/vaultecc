@@ -13,7 +13,9 @@ Estudiante de DAM aprendiendo a programar. Aquí voy subiendo mis ejercicios y p
  ### 📚 Mis módulos
 - [Programacion](https://github.com/vaultecc/Programacion): documentación, temario, tareas y proyectos de Programación.
 - [Sistemas-Informaticos](https://github.com/vaultecc/Sistemas-Informaticos): documentos, tareas y scripts de Sistemas Informáticos.
-- [practicas-EED](https://github.com/vaultecc/practicas-EED): prácticas y scripts del módulo de EED.
+- [practicas-EED](https://github.com/vaultecc/practicas-EED): prácticas y scripts del módulo de EDD.
+- [https://github.com/vaultecc/Base-de-datos.git): Bases de datos y scripts de mysql
+- [https://github.com/vaultecc/Lenguaje-de-marcas.git): Lenguaje de marcas con html y css
 
 ## Mis estadísticas
 
