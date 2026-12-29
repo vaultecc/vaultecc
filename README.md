@@ -11,7 +11,7 @@ Estudiante de DAM aprendiendo a programar. Aquí voy subiendo mis ejercicios y p
 - 🔧 Git y GitHub
 
 ### 🎵 Ripplay
-- [Ripplay]([https://github.com/vaultecc/Ripplay.git]): Mi app de música, guarda toda tu música y escúchala sin anuncios.
+- [Ripplay](https://github.com/vaultecc/Ripplay.git): Mi app de música, guarda toda tu música y escúchala sin anuncios.
 
  ### 📚 Mis módulos
 - [Programacion](https://github.com/vaultecc/Programacion): documentación, temario, tareas y proyectos de Programación.
