@@ -22,12 +22,8 @@ Estudiante de DAM aprendiendo a programar. Aquí voy subiendo mis ejercicios y p
 
 ## Mis estadísticas
 
-<br/>
-<p align="left">
-  <a href="https://github.com/vaultecc">
-  <img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=vaultecc&show_icons=true&theme=gruvbox&hide_border=true" />
-    <img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=vaultecc&theme=gruvbox&hide_border=true" />
-  </a>
+<p align="center">
+  <a href="https://github.com/vaultecc"><img width="49%" alt="Estadísticas de GitHub" src="https://github-stats-extended.vercel.app/api?username=vaultecc&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&ring_color=d4d4d4" /></a>
+  <a href="https://github.com/vaultecc"><img width="49%" alt="Racha de contribuciones" src="https://streak-stats.demolab.com/?user=vaultecc&hide_border=true&background=0a0a0a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=a3a3a3&dates=737373&stroke=262626" /></a>
+  <a href="https://github.com/vaultecc"><img width="99%" alt="Gráfica de contribuciones" src="https://github-readme-activity-graph.vercel.app/graph?username=vaultecc&bg_color=0a0a0a&color=ffffff&line=ffffff&point=ffffff&hide_border=true&hide_title=true" /></a>
 </p>
-<br>
-------
